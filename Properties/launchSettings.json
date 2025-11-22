@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "stringreverse": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

@@ -1,8 +1,37 @@
-﻿################################################################################
-# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
-################################################################################
+﻿# Visual Studio
+.vs/
+bin/
+obj/
 
-/feature2
+# User-specific files
+*.user
+*.csproj.user
+
+# Build results
+*.exe
+*.dll
 /feature/basic looping problem
 /feature-custom exception
-/anagram.cs
+/feature2
+/BridgeLabz-Training-Apexon.sln
+/compression.cs
+/countOdd_even.cs
+/FileName.cs
+/KmpAlgorithm.cs
+/firstNonRepeatingCharacter.cs
+/logicalproblems.csproj
+/Longestsubstring.cs
+/StringProblems.sln
+/vowels_consonent.cs
+/Rotationstring.cs
+/palin.cs
+/majorityelement.cs
+/LongestPalindrome.cs
+/longestword.cs
+/secondlargest.cs
+/Program.cs
+/slidingwindow.cs
+/obj/Debug/net6.0/logicalproblems.AssemblyInfo.cs
+/obj/Debug/net6.0/logicalproblems.AssemblyInfoInputs.cache
+/obj/Debug/net6.0/logicalproblems.assets.cache
+/obj/Debug/net6.0/logicalproblems.GeneratedMSBuildEditorConfig.editorconfig
